@@ -3,4 +3,5 @@
 * février 2013 - [rapport annuel 2013](http://brab80.webs.com/Rapport_CComptes_2013.html)
 * février 2014 - [rapport annuel 2014](http://brab80.webs.com/Rapport_CComptes_2014.html)
 * mars 2015 - [rapport annuel 2015](https://sites.google.com/site/brab80refs/)
+* 11.01.2016 - invitation aux [drinks de janvier]()
 * **13.01.2016** - création du wiki
