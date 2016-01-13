@@ -10,3 +10,8 @@
 
 * du 13.01.2016 au 18.01.2016 &Eacute;tat des projets soumis à la réflexion collective
 * 22.01.2016 : [Lettres collectives](https://github.com/bobjr-1/Brab80/wiki/D%C3%A9marches-collectives) notifiées au Syndic
+
+## Rapport annuel 2016
+
+* Bilans
+  * au 31.12.2015
