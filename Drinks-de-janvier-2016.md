@@ -1,30 +1,29 @@
 # Texte du courriel d'invitation
 
-### (envoyé le 11.01.2016 13h00)
+> (envoyé le 11.01.2016 13h00)
 
-Premiers contacts de l’année. Lundi 18/01 et jeudi 21/01
+## Premiers contacts de l’année. Lundi 18/01 et jeudi 21/01
 
 Je ne vous ai pas caché qu’au cours de ces derniers mois et en ce début d’année, la situation juridique du copropriétaire majoritaire a constitué mon point d’attention principal.
 
-Comme nous sommes tous sensés le savoir (selon l’adage “nul n’étant sensé ignorer la loi”), notre droit de participer à une assemblée générale est subordonné à diverses obligations :
+Comme nous sommes tous sensés le savoir (selon l’adage “nul n’étant sensé ignorer la loi”), notre **droit de participer** à une assemblée générale est **subordonné** à diverses obligations :
 
-figurer au sein de la liste des propriétaires qui ont fourni au Syndic leurs coordonnées, nom, adresse(s), quotités et références de lot(s) : article 577-8 §4 16° du Code Civil (texte complet en fin de message) ;
-avoir informé sans délai le syndic des droits personnels concédés à des tiers sur son (ses) lot(s) privatif(s) : article 577-10 §4 (dernière phrase) du Code Civil ;
-permettre à nos locataires éventuels de formuler par écrit leurs demandes ou observations éventuelles relatives à leur occupation, au même titre que nous, des parties communes : article 577-8 §4 8° du Code Civil.
-Comme l’indiquent Philippe Van de Wiele et Serge Winnykamien dans “Copropriété et syndic d’immeubles“ (préface de Jacques Borgers […père de Daniel…]), De Boeck & Larcier, 1997 :
-“Si cet article 577-10 §4, 1° et 2° règle l’information des tiers en l’absence de transcription,
-il pose par ailleurs une série de problèmes pratiques :
-il faudra que le syndic soit informé de l’identité de, non seulement chaque acquéreur,
-mais aussi chaque nouveau locataire ou nouvel occupant, ainsi que de chaque
-changement d’adresse d’un copropriétaire ;
-[p]our plus de sécurité, ces problèmes devront être abordés et solutionnés
-dans le règlement de copropriété (…) ;
-[e]nfin, signalons que tout occupant ne disposant pas d’un droit de vote
-peut se pourvoir devant le Juge de Paix dans les trois mois de la décision
-de l’assemblée générale qui viendrait à lui causer préjudice (art. 577-10 §4 in fine)“
-Depuis le 1er janvier 2016 hélas, même le nom de la nouvelle entité, qui était pourtant sensée accomplir, selon le point 4.5. du projet publié aux annexes du “Moniteur belge“ après dépôt au greffe le 23 juin 2015, “tant juridiquement que comptablement, toutes les opérations réalisées par la Société Absorbée portant sur le patrimoine transféré (…) à partir du 1er janvier 2016 à 00h01“, n’a toujours pas été enregistré en tant que dénomination d'une société de droit distinct par rapport à la défunte LOREBRU auprès de la Banque Carrefour des Entreprises.
-Le registre des entreprises de la Banque Carrefour des Entreprises contient toutes les données des sociétés valablement constituées en droit belge, à la fois en ce qui concerne leurs statuts, modfifications apportées à leurs organes de gestion, comptes annuels, assujettissement (ou non) à la TVA et obligations ONSS envers leur personnel salarié et/ou mandaté d’un droit de signature.
-Selon le discours de Mme B. De Pauw, présidente de la SLRB, le nom de la nouvelle entité serait “Le Logement Bruxellois” (voir le PDF joint)
+* **figurer** au sein de la liste des propriétaires qui ont fourni au Syndic leurs coordonnées, nom, adresse(s), quotités et références de lot(s) : article 577-8 §4 16° du Code Civil (texte complet en fin de message) ;
+* **avoir informé sans délai le syndic** des droits personnels concédés à des tiers sur son (ses) lot(s) privatif(s) : article 577-10 §4 (dernière phrase) du Code Civil ;
+* **permettre à nos locataires éventuels** de formuler par écrit leurs demandes ou observations éventuelles relatives à leur occupation, au même titre que nous, des parties communes : article 577-8 §4 8° du Code Civil.
+
+> Comme l’indiquent Philippe Van de Wiele et Serge Winnykamien dans “Copropriété et syndic d’immeubles“ (préface de Jacques Borgers […père de Daniel…]), De Boeck & Larcier, 1997 :
+> “Si cet article 577-10 §4, 1° et 2° règle l’information des tiers en l’absence de transcription,
+> il pose par ailleurs une série de problèmes pratiques :
+> * il faudra que le syndic soit informé de l’identité de, non seulement chaque acquéreur, mais aussi chaque nouveau locataire ou nouvel occupant, ainsi que de chaque changement d’adresse d’un copropriétaire ;
+> * [p]our plus de sécurité, ces problèmes devront être abordés et solutionnés dans le règlement de copropriété (…) ;
+* * [e]nfin, signalons que tout occupant ne disposant pas d’un droit de vote peut se pourvoir devant le Juge de Paix dans les trois mois de la décision de l’assemblée générale qui viendrait à lui causer préjudice (art. 577-10 §4 in fine)“
+
+Depuis le 1er janvier 2016 hélas, même le nom de la nouvelle entité, qui était pourtant sensée accomplir, selon le point 4.5. du projet publié aux annexes du “Moniteur belge“ après dépôt au greffe le 23 juin 2015, “*tant juridiquement que comptablement, toutes les opérations réalisées par la Société Absorbée portant sur le patrimoine transféré (…) à partir du 1er janvier 2016 à 00h01*“, n’a toujours pas été enregistré en tant que dénomination d'une société de droit distinct par rapport à la `défunte LOREBRU` auprès de la Banque Carrefour des Entreprises.
+
+> Le registre des entreprises de la Banque Carrefour des Entreprises contient toutes les données des sociétés valablement constituées en droit belge, à la fois en ce qui concerne leurs statuts, modfifications apportées à leurs organes de gestion, comptes annuels, assujettissement (ou non) à la TVA et obligations ONSS envers leur personnel salarié et/ou mandaté d’un droit de signature.
+> Selon le discours de Mme B. De Pauw, présidente de la SLRB, le nom de la nouvelle entité serait “Le Logement Bruxellois” (voir le PDF joint)
+
 Je vous invite à discuter des conséquences à éventuellement tirer des constatations qui précèdent, à l’occasion de deux réunions auxquelles je vous convie dans la Salle des Casiers :
 le lundi 18 janvier 2016, de 18h à 20h
 le jeudi 21 janvier 2016, de 19h à 20h
