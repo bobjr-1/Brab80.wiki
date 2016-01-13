@@ -1,3 +1,3 @@
-# Bienvenue au wiki Brab80 !
+# Bienvenue dans le *wiki* "Brab80" !
 
-x
+* 13.01.2016 - création du wiki
