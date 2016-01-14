@@ -28,7 +28,7 @@ Depuis le 1er janvier 2016 hélas, même le nom de la nouvelle entité, qui éta
 Je vous invite à discuter des conséquences à éventuellement tirer des constatations qui précèdent, à l’occasion de deux réunions auxquelles je vous convie dans la Salle des Casiers :
 
 * **le lundi 18 janvier 2016**, de 18h à 20h
-* ** le jeudi 21 janvier 2016**, de 19h à 20h
+* **le jeudi 21 janvier 2016**, de 19h à 20h
 
 La première réunion correspondra à notre habituel drink, ce qui nous permettra de mettre au point les divers points d’ordre du jour que nous souhaiterons, en tant que copropriétaires, notifier dans les temps (art. 577-6 §4 CC) par écrit au Syndic. Parmi ceux que nous avons évoqués lors de nos drinks précédents, nous examinerons ensemble s’il est opportun (ou non) d’inclure :
 
