@@ -7,7 +7,8 @@
 (pp. 10-11/16 du PV : comptes 2012 et bilan présenté au 31.12.2012) ;
    * le refus de décharge le plus récent, qui **fait courir les délais de prescription**, date de l'[AG du 27.02.2014](http://brab80.webs.com/Declaration_Resolution_(OdJ-AG2014-Item3).pdf) (point 3. de l'ordre du jour : comptes 2013 et bilan présenté au 31.12.2013).
 
-* Les comptes 2014 et le bilan présenté au 31.12.2014 par le syndic actuel ont été approuvés par l'AG du 24.03.2015, de sorte que **le syndic *sprl Managimm* a obtenu décharge de sa gestion**.
+* Les comptes 2014 et le bilan présenté au 31.12.2014 par le syndic actuel ont été approuvés par l'AG du 24.03.2015, de sorte que
+    * **le syndic *sprl Managimm* a obtenu décharge de sa gestion**.
 
 * Situation juridique du copropriétaire majoritaire après le 01.01.2016.
 
