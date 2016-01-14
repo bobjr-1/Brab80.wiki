@@ -1,7 +1,7 @@
 ## 1.&nbsp; Décharge (ou non) au syndic précédent ?
 
 * Rappel de la **[doctrine](https://sites.google.com/site/brab80refs/home/doctrine/prescription)** en matière de prescription, figurant en annexe au Rapport 2015.
-   * Le refus de décharge le plus ancien date de l'[AG du 27.03.2012](http://brab80.webs.com/PV_AG_2012.pdf) (comptes 2011 et bilan présenté au 31.12.2011) ;
+   * Le refus de décharge le plus ancien date de l'[AG du 27.03.2012](http://brab80.webs.com/PV_AG_2012.pdf) (Cf. p. 7/12 du PV : comptes 2011 et bilan présenté au 31.12.2011) ;
    * un deuxième refus a eu lieu à l'AG du 30.04.2013 (comptes 2012 et bilan présenté au 31.12.2012) ;
    * le refus de décharge le plus récent, qui **fait courir les délais de prescription**, date de l'AG du 27.02.2014 (comptes 2013 et bilan présenté au 31.12.2013).
 * Situation juridique du copropriétaire majoritaire après le 01.01.2016.
