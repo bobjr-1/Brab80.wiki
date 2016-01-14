@@ -14,9 +14,10 @@ En vue de la prochaine réunion de l'assemblée générale des copropriétaires 
 
 ####Aide-mémoire des bases juridiques (majorités requises)
 
-* majorité simple = art 577-x
-* majorité des 3/4 = art 577-x
-* unanimité = art 577-x
+* majorité simple = art 577-6 §8
+* majorité des 3/4 = art 577-7 §1er 1°
+* majorité des 4/5 = art 577-7 §1er 2°
+* unanimité = art 577-7 §3
 
 ##Paragraphes de conclusion
 Comme, la prochaine assemblée générale, en première convocation, aura lieu au début de la première quinzaine du mois de mars 2016, il est relevé que les présentes propositions écrites vous arrivent en temps utile pour que vous l'inscriviez à l'ordre du jour de la réunion de l'assemblée générale, puisqu'elles sont réputées vous être parvenues plus de trois semaines avant le premier jour de ladite quinzaine (art. 577-6 §3 du Code Civil)
