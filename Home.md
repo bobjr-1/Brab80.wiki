@@ -5,6 +5,7 @@
 * mars 2015 - [rapport annuel 2015](https://sites.google.com/site/brab80refs/)
 * 11.01.2016 - invitation aux [drinks de janvier](https://github.com/bobjr-1/Brab80/wiki/Drinks-de-janvier-2016)
 * **13.01.2016** - création du wiki
+* 14.01.2016 - début de la préparation des démarches collectives
 
 ## Démarches collectives
 
