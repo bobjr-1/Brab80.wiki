@@ -34,7 +34,7 @@ La première réunion correspondra à notre habituel drink, ce qui nous permettr
 
 * une proposition relative à la décharge (ou non) du syndic précédent des exercices 2011, 2012 et 2013 ;
 la constitution d’un fonds de réserve spécifique destiné à alléger la charge d’une réfection des sous-sols de l’immeuble ;
-un rappel de l’interdiction formelle pour une ACP de recourir à un marché public ;
+* un rappel de l’interdiction formelle pour une ACP de recourir à un marché public ;
 * une proposition d’entérinement de la proposition de règlement de copropriété qui a figuré sans discontinuer depuis janvier 2014 à l’adresse http://brab80.webs.com/index.htm#20140210, le tout sans apporter de modification à l’Acte de Base, de telle manière à éviter à l'ACP et son Syndic l’obligation de passer par un acte notarié ;
 * la réfection des trottoirs du côté adjacent à l’immeuble (et non seulement au côté adjacent aux jardins), afin d'achever l'étanchéification des abords situés du côté de l'Avenue de la Brabançonne ;
 * un mandat à donner au conseil de copropriété de fournir à l’AG statutaire de 2017 un diagnostic des pathologies affectant les parties communes des sous-sols et des parties privatives des garages et/ou de communiquer à l’AG l’estimation exact du coût des réfections réellement indispensables à la stabilité de l'immeuble, et celles qui devront être supportées de façon privative par les propriétaires de garages pour l’embellissement éventuel de leur bien  ;
