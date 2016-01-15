@@ -1,16 +1,16 @@
 # Bienvenue dans le *wiki* "Brab80" !
 
-* février 2013 - [rapport annuel 2013](http://brab80.webs.com/Rapport_CComptes_2013.html)
-* janvier-février 2014 - [rapport annuel 2014](http://brab80.webs.com/Rapport_CComptes_2014.html)
-* mars 2015 - [rapport annuel 2015](https://sites.google.com/site/brab80refs/)
-* 11.01.2016 - invitation aux [drinks de janvier](https://github.com/bobjr-1/Brab80/wiki/Drinks-de-janvier-2016)
-* **13.01.2016** - création du wiki
-* 14.01.2016 - début de la préparation des démarches collectives
+* février 2013 - [Rapport annuel 2013](http://brab80.webs.com/Rapport_CComptes_2013.html)
+* janvier-février 2014 - [Rapport annuel 2014](http://brab80.webs.com/Rapport_CComptes_2014.html)
+* mars 2015 - [Rapport annuel 2015](https://sites.google.com/site/brab80refs/)
+* 11.01.2016 - Invitation aux [drinks de janvier](https://github.com/bobjr-1/Brab80/wiki/Drinks-de-janvier-2016)
+* **13.01.2016** - Création du wiki
+* 14.01.2016 - Début de la préparation des démarches collectives
 
 ## Démarches collectives
 
-* du 13.01.2016 au 18.01.2016 &Eacute;tat des projets soumis à la réflexion collective
-* 22.01.2016 : [Lettres collectives](https://github.com/bobjr-1/Brab80/wiki/D%C3%A9marches-collectives) notifiées au Syndic
+* du 13.01.2016 au 18.01.2016 - &Eacute;tat des projets soumis à la réflexion collective
+* 22.01.2016 - Fin de la mise au point de [lettres collectives](https://github.com/bobjr-1/Brab80/wiki/D%C3%A9marches-collectives) à notifier au Syndic
 
 ## Rapport annuel 2016
 
