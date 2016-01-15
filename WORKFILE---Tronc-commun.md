@@ -27,7 +27,7 @@ Comme la prochaine assemblée générale, en première convocation, aura lieu au
 
 Il me paraît important de noter que la mise au point des présentes propositions écrites vise à refléter le souci :
 
-* de n'inscrire à l'ordre que des propositions qui ont été souhaitées par au moins cinq copropriétaires ; pour arriver à identifier ces propositions, des rencontres informelles ont été organisées tout au long de l'année écoulée ;
+* de n'inscrire à l'ordre du jour que des propositions qui ont été souhaitées par au moins cinq copropriétaires ; pour arriver à identifier ces propositions, des rencontres informelles ont été organisées tout au long de l'année écoulée ;
 * de formuler ces propositions de telle manière à décrire de manière succincte l'objet de la discussion ;
     * ainsi, les autres copropriétaires pourront se préparer ;
     * de même, le président de séance de l'assemblée générale pourra ainsi maîtriser le champ et la durée des débats ;
@@ -37,4 +37,3 @@ Il me paraît important de noter que la mise au point des présentes proposition
     * il est également demandé au secrétaire de l'assemblée générale de ne pas prévoir de vote sur un libellé alternatif
 
 Si les copropriétaires suivants, par leur signature, soutiennent l'inscription de ces propositions à l'assemblée générale, ils se réservent le droit d'orienter librement leur vote définitif en fonction des arguments qui seront échangés pendant les débats.
-
