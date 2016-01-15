@@ -10,7 +10,15 @@
 * Les comptes 2014 et le bilan présenté au 31.12.2014 par le syndic actuel ont été approuvés par l'AG du 24.03.2015, de sorte que
     * **le syndic *sprl Managimm* a obtenu décharge de sa gestion**.
 
-* Situation juridique du copropriétaire majoritaire après le 01.01.2016.
+* Ces décisions se prennent à la **majorité simple**.
+
+* La situation juridique du copropriétaire majoritaire avant comme après le 01.01.2016 rend difficiles l'organisation dans de bonnes conditions d'un contact avec lui.
+
+* Seulement deux réactions reçues par courriel, qui vont dans deux sens divergents.
+
+* Suite au drink d'octobre 2015, consulté l'avocat de la copropriété ; *nihil obstat* pour un dossier charpenté aux yeux d'un juge.
+
+
 
 
 
