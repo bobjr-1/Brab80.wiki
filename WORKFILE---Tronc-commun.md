@@ -30,7 +30,7 @@ Il me paraît important de noter que la mise au point des présentes proposition
 * de n'inscrire à l'ordre du jour que des propositions qui ont été souhaitées par au moins cinq copropriétaires ; pour arriver à identifier ces propositions, des rencontres informelles ont été organisées tout au long de l'année écoulée ;
 * de formuler ces propositions de telle manière à décrire de manière succincte l'objet de la discussion ;
     * ainsi, les autres copropriétaires pourront se préparer ;
-    * de même, le président de séance de l'assemblée générale pourra ainsi maîtriser le champ et la durée des débats ;
+    * de même, le président de séance de l'assemblée générale pourra mieux maîtriser les champ et durée des débats ;
     * il est demandé au secrétaire de séance de l'assemblée générale d'**intégrer la description succincte de chaque proposition dans le procès-verbal** ;
 * de rédiger le libellé des propositions sous forme de questions fermées (Oui/Non) permettant de dégager par le vote la volonté non ambiguë de l'assemblée générale.
     * => Il est demandé au secrétaire de l'assemblée générale d'attirer l'attention de l'assemblée générale sur la majorité requise avant le début de chaque vote.
