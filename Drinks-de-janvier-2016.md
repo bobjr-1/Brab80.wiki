@@ -38,7 +38,7 @@ la constitution d’un fonds de réserve spécifique destiné à alléger la cha
 * une proposition d’entérinement de la proposition de règlement de copropriété qui a figuré sans discontinuer depuis janvier 2014 à l’adresse http://brab80.webs.com/index.htm#20140210, le tout sans apporter de modification à l’Acte de Base, de telle manière à éviter à l'ACP et son Syndic l’obligation de passer par un acte notarié ;
 * la réfection des trottoirs du côté adjacent à l’immeuble (et non seulement au côté adjacent aux jardins), afin d'achever l'étanchéification des abords situés du côté de l'Avenue de la Brabançonne ;
 * un mandat à donner au conseil de copropriété de fournir à l’AG statutaire de 2017 un diagnostic des pathologies affectant les parties communes des sous-sols et des parties privatives des garages et/ou de communiquer à l’AG l’estimation exact du coût des réfections réellement indispensables à la stabilité de l'immeuble, et celles qui devront être supportées de façon privative par les propriétaires de garages pour l’embellissement éventuel de leur bien  ;
-un lancement de projet de compost collectif, par exemple sur le modèle de celui du parc de la Vallée du Maelbeek (voir page 2/3 du mail du GAQ du 08.01.2016) ;
+* un lancement de projet de compost collectif, par exemple sur le modèle de celui du parc de la Vallée du Maelbeek (voir page 2/3 du mail du GAQ du 08.01.2016) ;
 * une demande au Syndic d’évaluer le degré de conformité des installations électriques, en particulier des prises de terre, et du coût éventuel de remise en conformité ;
 * (... tout autre sujet que vous considéreriez comme potentiellement mûr pour une AG devant se tenir en 2016 ...)
 
