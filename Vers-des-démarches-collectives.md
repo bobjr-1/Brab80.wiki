@@ -50,10 +50,17 @@ Faut-il (ou non) commander des travaux pour réparer le trottoir du côté adjac
 
 * L'[AG du 24.03.2015](http://brab80.webs.com/AG2015/OdJ_AG_20150324.pdf) a refusé d'accorder de mandat au conseil de copropriété d'élaborer la suite du projet sur les bases de l'association "Fontenelle/JZH Partners".
 
+* Sur l'initiative du Syndic, le conseil de copropriété a été informé que les estimations budgétaires des étapes successives des travaux avaient été surévaluées par l'association "Fontenelle/JZH Partners" ; toutefois, les auteurs de cet avis n'ont pu se prononcer, ni sur les causes des pathologies, ni sur leur localisation, ni sur la nature des remèdes.
+
 * Il est rappelé la proposition contenue dans le [courriel](https://github.com/bobjr-1/Brab80/wiki/Drinks-de-janvier-2016) qui vous a été envoyé le 11.01.2016 : 
-   * "x"
+   * "un mandat à donner au conseil de copropriété de fournir à l’AG statutaire de 2017 un diagnostic des pathologies affectant les parties communes des sous-sols et des parties privatives des garages" ;
+   * "un mandat à donner au conseil de copropriété de communiquer à l’AG statutaire de 2017 l’estimation exact du coût des réfections réellement indispensables à la stabilité de l'immeuble, et de celles qui devront être supportées de façon privative par les propriétaires de garages pour l’embellissement éventuel de leur bien"
+   * majorité requise : comme il s'agit d'un mandat à confier au conseil de copropriété, **75%**
+   * budget estimé : 0 &euro; (aucune décision ne pouvant être prise, même sous la forme d'une AG extraordinaire, en 2016)
 
 ---
+
+#### Considérations en dehors de la démarche collective proprement dite
 
 Il est rappelé l'extrait suivant du procès-verbal de l'[AG du 27.03.2012](http://brab80.webs.com/PV_AG_2012.pdf)
 
@@ -84,14 +91,10 @@ règlement  de  copropriété,   et  relèvent  par conséquent de  l'article **
 pour  son  profit  personnel,  il  devra  supporter  seul  cette  augmentation »  (art.  62 du 
 règlement de copropriété)"
 
+Par ailleurs, en tant que Commissaire aux comptes, j'ai exploré l'idée avec le Syndic de recommander à l'AG
 
-
-   * majorité requise : comme il s'agit d'un mandat à confier au conseil de copropriété, **75%**
-   * budget estimé : 0 &euro;
-
-
-
-Fournir à l’AG statutaire de 2017 un diagnostic des pathologies affectant les parties communes des sous-sols et des parties privatives des garages
-Communiquer à l’AG l’estimation exact du coût des réfections réellement indispensables à la stabilité de l'immeuble, et celles qui devront être supportées de façon privative par les propriétaires de garages pour l’embellissement éventuel de leur bien
-
+* de scinder le fonds de réserve entre : 
+   * un fonds de réserve "général", destiné à couvrir les aléas de réparations futures (ex. ascenseurs, chaufferie, canalisations, ...) ;
+   * un fonds de réserve "spécifique", destiné à alléger la prise en charge par les copropriétaires de futurs travaux dans les sous-sols ;
+* d'établir une clé de répartition des appels auprès des copropriétaires permettant une alimentation plus rapide du fonds de réserve spécifique par rapport au fonds de réserve général.
 
