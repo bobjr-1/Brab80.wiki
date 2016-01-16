@@ -34,7 +34,9 @@ Faut-il (ou non) commander des travaux pour réparer le trottoir du côté adjac
 ## [5.](https://github.com/bobjr-1/Brab80-Flash-Notes/wiki/5)
 
 Faut-il (ou non) donner mandat au conseil de copropriété d'effectuer une estimation scientifique des travaux nécessaires dans les sous-sols ?  
-NB : un mandat du conseil de copropriété ne peut durer qu'un an, il ne doit pas porter sur une compétence du syndic, et il nécessite la production de deux rapports semestriels aux copropriétaires à propos de la manière dont le conseil de copropriété a exercé son mandat (art. 577-7 §1 c) CC)
+
+**NB :**  
+un mandat du conseil de copropriété ne peut durer qu'un an, il ne doit pas porter sur une compétence du syndic, et il nécessite la production de deux rapports semestriels aux copropriétaires à propos de la manière dont le conseil de copropriété a exercé son mandat (art. 577-7 §1 c) CC)
 
 ---
 
