@@ -31,5 +31,8 @@ Faut-il (ou non) commander des travaux pour réparer le trottoir du côté adjac
 
 ----
 
-## [5.](https://github.com/bobjr-1/Brab80-Flash-Notes/wiki/5)
+## [5.](https://github.com/bobjr-1/Brab80-Flash-Notes/wiki/5) Mandat au conseil de copropriété.
+
+#### * Fournir à l’AG statutaire de 2017 un diagnostic des pathologies affectant les parties communes des sous-sols et des parties privatives des garages
+#### * et/ou de communiquer à l’AG l’estimation exact du coût des réfections réellement indispensables à la stabilité de l'immeuble, et celles qui devront être supportées de façon privative par les propriétaires de garages pour l’embellissement éventuel de leur bien ;
 
