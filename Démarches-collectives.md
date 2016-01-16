@@ -18,7 +18,7 @@
 
 * Suite au drink d'octobre 2015, consulté l'avocat de la copropriété ; *nihil obstat* pour un dossier charpenté aux yeux d'un juge.
 
-## <font color="black">[2.](https://github.com/bobjr-1/Brab80-Flash-Notes/wiki/2)</font> Interdiction formelle pour une ACP d'organiser des marchés publics
+## <font color="black">2.[](https://github.com/bobjr-1/Brab80-Flash-Notes/wiki/2)</font> Interdiction formelle pour une ACP d'organiser des marchés publics
 
 * La plainte de l'architecte Fontenelle confirme que, pendant trois ans, confusion a été faite :
    * **(a) entre l'ACP**, représentée d'avril 2011 à février 2012 par le conseil de copropriété, présidé par M. Chr. Feijt ayant reçu mandat (mais n'ayant plus sollicité de mandat à la majorité des 3/4 depuis l'AG du 27.03.2012) de publier un appel d'offres au "*Bulletin des Adjudications*" ;
