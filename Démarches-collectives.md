@@ -38,7 +38,7 @@
 
 ## [3.](https://github.com/bobjr-1/Brab80-Flash-Notes/wiki/3) Entérinement du règlement de copropriété conforme à la loi du 2 juin 2010
 
-* La loi du 2 juin 2010 a modifié le Code Civil à propos des statuts des copropriétés de la manière suivante
+* La loi du 2 juin 2010 a modifié le Code Civil à propos des statuts des copropriétés de la manière suivante :  
 "*L'acte de base et le règlement de copropriété, qui constituent les statuts de l'immeuble ou du groupe d'immeubles bâtis, ainsi que toute modification apportée à ceux-ci, doivent faire l'objet d'un acte authentique*" (art. 577-4 §1er CC) et "*Les dispositions de la présente section sont impératives. Les dispositions statutaires non conformes à la législation en vigueur sont de plein droit remplacées par les dispositions légales correspondantes à compter de leur entrée en vigueur*" (art. 577-14 CC)
    * les statuts ont fait l'objet d'un acte authentique lors de leur transcription en 1955 et 1956 ;
    * l'[Acte de base](http://brab80.webs.com/Acte_de_Base.pdf) n'a jamais plus été modifié depuis 1956 ;
