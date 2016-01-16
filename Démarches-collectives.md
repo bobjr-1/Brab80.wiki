@@ -44,7 +44,23 @@
    * l'[Acte de base](http://brab80.webs.com/Acte_de_Base.pdf) n'a jamais plus été modifié depuis 1956 ;
    * les règles de fonctionnement de l'assemblée générale, le contrat de syndic, la décision de ne pas créer d'associations partielles prise par l'AG du 30.04.2013 et les règles de fonctionnement du conseil de copropriété ont été autant de mises en conformité progressive par rapport à la loi du 02.06.2010, ce qui a confirmé que certaines dispositions du règlement de copropriété ont été réputées caduques, de par l'usage. 
 
-* L'[AG du 28.04.2011 (point 10 - p8/14)](http://brab80.webs.com/PV_AG_20110428.pdf) a décidé de confier un budget de 1.000 &euro; HTVA au syndic pour obtenir d'un cabinet d'avocats le toilettage du règlement de copropriété ; l'AG du 27.03.2012 a doublé ce budget (=> 2.420 &euro; TTC)
+* L'Assemblée générale [p. 10](http://brab80.webs.com/PV_AG_20110428.pdf) du 28.04.2011 a décidé de confier un budget de 1.000 &euro; HTVA au syndic afin d'obtenir des conseils d'un cabinet d'avocats pour préparer le toilettage du règlement de copropriété ; l'AG du 27.03.2012 a doublé ce budget d'étude (=> 2.420 &euro; TTC), mais
+   * le syndic a terminé son mandat le 30.06.2013 sans avoir analysé (ou fait analyser par le conseil de copropriété) les résultats de l'étude ;
+   * de fait, l'étude du Cabinet Arquin, parvenue au syndic peu après l'AG du 30.04.2013, ne pouvait pas tenir compte du fait que les quatre associations partielles n'avaient pas été "*recréées*".
 
-* sur le [Blog de la Brabançonne](http://brab80.webs.com/index.htm#20140210)
+* Après de multiples contacts avec le Syndicat National des Propriétaires et Copropriétaires (SNPC), une invitation
+a été lancée auprès de quelques copropriétaires pour constituer un "Groupe des Sages", destiné à passer en revue
+les travaux du Cabinet Arquin, et de faire une proposition de statuts conformes auprès de l'AG ; ce "Groupe des Sages" s'est constitué le 01.01.2014 ; il a été formé des personnes suivantes (par ordre alphabétique) :
+   * Robert DUMOULIN (*),
+   * Michel GUILLAUME,
+   * Olivier HAMAL (Président du SNPC),
+   * Montserrat MARTIN MORENO (*),
+   * Marianne PALAMIDES (SNPC),
+   * Guy SMITS (*),
+   * David WEYTSMAN.
+
+* Une réunion du "Groupe des Sages" a été organisée avec les personnes (*) le 30.01.2014.
+   * Le "toilettage" qu'ils ont effectué en tenant compte des travaux du Cabinet Arquin, de la loi du 02.06.2010 et de la décision de l'AG du 30.04.2013 de ne pas créer d'associations partielles figure sur le [Blog de la Brabançonne](http://brab80.webs.com/index.htm#20140210) depuis le 10.02.2014.
+   * Il est possible depuis lors à tous les copropriétaires de prendre connaissance de [toutes les opérations de toilettage] effectuées par le "Groupe des Sages", ainsi que du texte du **[règlement de copropriété conforme à l'article 577-4 §1er du Code Civil]()**.
+
 
