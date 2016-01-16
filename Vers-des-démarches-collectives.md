@@ -44,5 +44,12 @@ Faut-il (ou non) lancer l'idée d'un projet de compost collectif ?
 
 ---
 
-## [7.](https://github.com/bobjr-1/Brab80-Flash-Notes/wiki/7) x
+## [7.](https://github.com/bobjr-1/Brab80-Flash-Notes/wiki/7) Demander au Syndic d’évaluer le degré de conformité des installations électriques
+
+* un courriel à ce propos a été relayé le 06.01.2016
+
+* L'idée que ce soit l'AG qui invite  le Syndic à étudier à plusieurs avantages, par rapport à l'expression de souhaits de particuliers : 
+   * s'il n'y a pas d'urgence particulière qui est identifiée par le Syndic, il peut se limiter à fournir verbalement l'état d'avancement de ses réflexions au conseil de copropriété ;
+   * si son étude l'amène à se rendre compte que les solutions seront relativement onéreuses, il dispose du temps nécessaire pour examiner les moyens de les financer jusqu'à l'AG de 2017 ;
+   * en cas d'urgence immédiate, le Syndic pourrait réaliser toutes les commandes de travaux nécessaires ; il ne devrait même plus démontrer que la dépense était inattendue, puisque l'AG de 2016 aurait déjà attiré son attention et lui aurait demandé de prendre toutes les mesures de sécurité indispensables.
 
