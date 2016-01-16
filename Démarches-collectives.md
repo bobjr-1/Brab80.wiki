@@ -62,7 +62,8 @@ les travaux du Cabinet Arquin, et de faire une proposition de statuts conformes 
 
 * Une réunion du "Groupe des Sages" a été organisée avec les personnes (*) le 30.01.2014.
    * Le "toilettage" qu'ils ont effectué en tenant compte des travaux du Cabinet Arquin, de la loi du 02.06.2010 et de la décision de l'AG du 30.04.2013 de ne pas créer d'associations partielles figure sur le [Blog de la Brabançonne](http://brab80.webs.com/index.htm#20140210) depuis le 10.02.2014.
-   * Il est possible depuis lors à tous les copropriétaires de prendre connaissance de [toutes les opérations de toilettage](http://brab80.webs.com/Modifs_Arquin&Grp20140130.pdf) effectuées par le "Groupe des Sages", ainsi que du texte du **[règlement de copropriété conforme à l'article 577-4 §1er du Code Civil](http://brab80.webs.com/Statuts_(Conformes).pdf)**.
+   * Il est possible depuis lors à tous les copropriétaires de prendre connaissance de [toutes les opérations de toilettage](http://brab80.webs.com/Modifs_Arquin&Grp20140130.pdf) effectuées par le "Groupe des Sages", ainsi que du texte du **[règlement de copropriété conforme à l'article 577-4 §1er du Code Civil](http://brab80.webs.com/Statuts_(Conformes).pdf)** ;
+   * la numérotation des articles du règlement de copropriété a été conservée par le "Groupe des Sages" afin de maintenir la validité de la structure du dit règlement, ainsi que des références qui ont été faites par le passé à certains de ses articles.
 
 * Depuis le 10.02.2014, ni le Syndic, ni le moindre membre du "Groupe des Sages" n'a reçu de proposition d'amendement (correction ou complément) de la part des autres copropriétaires.
 
