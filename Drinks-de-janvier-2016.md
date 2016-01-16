@@ -2,7 +2,7 @@
 
 > (envoyé le 11.01.2016 13h00)
 
-## Premiers contacts de l’année. Lundi 18/01 et jeudi 21/01
+### Premiers contacts de l’année. Lundi 18/01 et jeudi 21/01
 
 Je ne vous ai pas caché qu’au cours de ces derniers mois et en ce début d’année, la situation juridique du copropriétaire majoritaire a constitué mon point d’attention principal.
 
