@@ -27,7 +27,8 @@ Faut-il (ou non) donner mandat au Syndic de transcrire le règlement de copropri
 
 ## [4.](https://github.com/bobjr-1/Brab80-Flash-Notes/wiki/4) Travaux. Réfection des trottoirs du côté adjacent à l’immeuble
 
-* Le procès-verbal de l'AG du xx.XX.2010 indiquait que "x"
+* Le point B.4.2. du procès-verbal de l'[AG du 31.03.2009](http://brab80.webs.com/PV_AG_Brab_2009.pdf) indiquait :  
+"*L'Assemblée Générale Statutaire du 24.04.2008 avait permis au Conseil de Gérance de faire état de son opinion selon laquelle, au-delà des nécessaires travaux de réfection des trottoirs bordant l'allée carrossable, il y avait lieu pour lui de continuer à examiner les solutions qui décourageraient le stationnement permanent actuellement constaté sur l'allée carrossable, et de faire en sorte de réaliser à terme un aménagement à la fois esthétique et fonctionnel des abords de l'immeuble. On retiendra d'un long échange de vues en Assemblée, la suggestion de mettre des potelets devant les entrées afin que les voitures ne bloquent pas celles-ci.*"
 
 * L'architecte Fontenelle avait interprété le marché de service (phase d'étude consistant en la production d'une esquisse en 90 jours calendrier et avec une réduction d'honoraires de 40% sur le cahier de charges "honoraires architecture" spécifique mis à disposition par la SLRB) comme incluant la transformation de la voie carrossable et de ses deux trottoirs en un espace herboré. Toutefois,
    * son esquisse reportait la réfection de la voie carrossable et des trottoirs après l'achèvement de travaux d'infrastructure conséquents dans les sous-sol => dépassement des budgets et retards ;
