@@ -24,9 +24,11 @@
    * **(a) entre l'ACP**, représentée d'avril 2011 à février 2012 par le conseil de copropriété, présidé par M. Chr. Feijt ayant reçu mandat (mais n'ayant plus sollicité de mandat à la majorité des 3/4 depuis l'AG du 27.03.2012) de publier un appel d'offres au "*Bulletin des Adjudications*" ;
    * entre l'ACP, représentée exclusivement par le syndic, à la condition que celui-ci obtienne des autorisations d'effectuer les différentes étapes de travaux de l'AG (ce qui ne fut pas le cas, ni pour l'attribution du marché, ni pour l'exécution de forages), et
    * **(b) le copropriétaire principal**.
+
 * Il devrait être **rappelé que seul le syndic est réputé être mandaté** par l'AG pour traiter avec des tiers, y compris en ce qui concerne l'échange de courriels avec eux ou d'organiser des réunions avec eux ou obtenir des documents ou études d'eux ;
    * *idem* (= le syndic seul responsable habilité) lorsqu'il s'agit d'examiner si les conditions de faisabilité de travaux futurs (techniques, financement, garanties contractuelles, obtention préalables de permis d'environnement, etc.) sont réunies ;
    * *idem* en ce qui concerne l'exécution de travaux décidés par l'AG, l'appel des fonds nécessaires en cas de pré-financements par le fonds de réserve décidés par l'AG.
+
 * L'avis de l'avocat de la copropriété est dépourvu d'ambiguïté : **une ACP ne peut pas être considérée comme un "*pouvoir adjudicateur*"**, au sens de l'article 2 de la loi du 15 juin 2006 relative aux marchés publics ; certes, l'ACP a une personnalité juridique, mais ...
    * l'ACP n'a **pas** été créée pour satisfaire spécifiquement des besoins d’intérêt général ayant un caractère autre qu’industriel ou commercial ; l'ACP n'a pas pour objet de servir un quelconque intérêt général ;
    * le copropriétaire majoritaire est lié par l’acte de base et le règlement de copropriété au même titre que les autres copropriétaires (article 577-4 du Code civil) ; de ce fait, il se trouve dans une position de simple propriétaire n’ayant aucune volonté de servir un intérêt général ;
