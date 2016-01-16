@@ -38,8 +38,9 @@ Faut-il (ou non) donner mandat au Syndic de transcrire le règlement de copropri
 
 * Faisant suite à un avis du service des pompiers de la Ville de Bruxelles, le Syndic a décidé la [fermeture permanente à partir du 21.07.2014](http://brab80.webs.com/Avis_Voie_Carrossable_201407716.pdf) de l'accès des véhicules à la voie carrossable. 
 
-* L'AG du xx.03.2015 a voté la motion suivante : "x"
+* L'[AG du 24.03.2015](http://brab80.webs.com/AG2015/OdJ_AG_20150324.pdf) a voté la motion suivante : "*17) Réparation des trottoirs devant la Résidence sur le terrain privé - budget 2.600 &euro;*"
+   * Comme indiqué dans le texte de la motion, la réfection s'est effectuée "devant la Résidence sur le privé", c'est-à-dire uniquement du côté adjacent aux jardins).
 
-
- (et non seulement au côté adjacent aux jardins), afin d'achever l'étanchéification des abords situés du côté de l'Avenue de la Brabançonne ;
+* La question est de savoir si la réparation de l'autre trottoir, celui qui est situé le long des trois entrées de l'immeuble est également souhaitée.
+   * budget estimé : 2.600 &euro; / 2.700 &euro; (soit 15 à 16 &euro; pour 600 quotités)
 
