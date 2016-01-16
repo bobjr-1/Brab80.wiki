@@ -80,7 +80,7 @@ mettra en aucune manière en danger la stabilité de l'immeuble.
 pour  son  profit  personnel,  il  devra  supporter  seul  cette  augmentation »  (art.  62  du 
 règlement de copropriété, déposé chez Me Morren le 27 juillet 1955)"
 
-En cas d'adoption du règlement de copropriété (tel que mis au point par le "Groupe des Sages"), cette déclaration s'interprète désormais comme suit, et pourrait être renouvelée :
+En cas d'[adoption du règlement de copropriété](https://github.com/bobjr-1/Brab80-Flash-Notes/wiki/3) (tel que mis au point par le "Groupe des Sages"), cette déclaration s'interprète désormais comme suit, et pourrait être renouvelée :
 > 1.  Seuls  les  travaux  de  stabilité  de  l'immeuble,  dont  **le Syndic**  aura  démontré  en   Assemblée 
 le **caractère absolument urgent**,  seront  susceptibles  d'être  supportés  solidairement  par  les 
 propriétaires  d'appartements  et  de  garages,  car  ils  relèvent  de  l'article  **38  du 
