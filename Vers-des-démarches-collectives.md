@@ -50,11 +50,11 @@ Faut-il (ou non) commander des travaux pour réparer le trottoir du côté adjac
 
 * L'[AG du 24.03.2015](http://brab80.webs.com/AG2015/OdJ_AG_20150324.pdf) a refusé d'accorder de mandat au conseil de copropriété de "relancer" le projet à partir des hypothèses de travail de l'association "Fontenelle/JZH Partners".
 
-* Sur l'initiative du Syndic, le conseil de copropriété a été informé que les estimations budgétaires des étapes successives des travaux avaient été surévaluées par l'association "Fontenelle/JZH Partners" ; toutefois, les auteurs de cet avis n'ont pu se prononcer, ni sur les causes des pathologies, ni sur leur localisation, ni sur la nature des remèdes.
+* Sur l'initiative du Syndic, le conseil de copropriété a été informé que les estimations budgétaires des étapes successives des travaux avaient été surévaluées par l'association "Fontenelle/JZH Partners" ; toutefois, les auteurs de cet avis n'ont pu se prononcer, ni sur les causes scientifiques des pathologies, ni sur leur localisation, ni sur la nature des remèdes ou la durée pendant laquelle les dits remèdes suffiraient pour préserver les sous-sols de nouvelles infiltrations.
 
 * Il est rappelé la proposition contenue dans le [courriel](https://github.com/bobjr-1/Brab80/wiki/Drinks-de-janvier-2016) qui vous a été envoyé le 11.01.2016 : 
    * "un mandat à donner au conseil de copropriété de fournir à l’AG statutaire de 2017 un diagnostic des pathologies affectant les parties communes des sous-sols et des parties privatives des garages" ;
-   * "un mandat à donner au conseil de copropriété de communiquer à l’AG statutaire de 2017 l’estimation exact du coût des réfections réellement indispensables à la stabilité de l'immeuble, et de celles qui devront être supportées de façon privative par les propriétaires de garages pour l’embellissement éventuel de leur bien"
+   * "un mandat à donner au conseil de copropriété de communiquer à l’AG statutaire de 2017 l’estimation exacte du coût des réfections réellement indispensables à la stabilité de l'immeuble, et de celles qui devront être supportées de façon privative par les propriétaires de garages pour l’embellissement éventuel de leur bien" ;
    * majorité requise : comme il s'agit d'un mandat à confier au conseil de copropriété, **75%**
    * budget estimé : 0 &euro; (aucune décision ne pouvant être prise, même sous la forme d'une AG extraordinaire, en 2016)
 
