@@ -31,11 +31,12 @@ Faut-il (ou non) donner mandat au Syndic de transcrire le règlement de copropri
 "*L'Assemblée Générale Statutaire du 24.04.2008 avait permis au Conseil de Gérance de faire état de son opinion selon laquelle, au-delà des nécessaires travaux de réfection des trottoirs bordant l'allée carrossable, il y avait lieu pour lui de continuer à examiner les solutions qui décourageraient le stationnement permanent actuellement constaté sur l'allée carrossable, et de faire en sorte de réaliser à terme un aménagement à la fois esthétique et fonctionnel des abords de l'immeuble. On retiendra d'un long échange de vues en Assemblée, la suggestion de mettre des potelets devant les entrées afin que les voitures ne bloquent pas celles-ci.*"
 
 * L'architecte Fontenelle avait interprété le marché de service (phase d'étude consistant en la production d'une esquisse en 90 jours calendrier et avec une réduction d'honoraires de 40% sur le cahier de charges "honoraires architecture" spécifique mis à disposition par la SLRB) comme incluant la transformation de la voie carrossable et de ses deux trottoirs en un espace herboré. Toutefois,
-   * son esquisse reportait la réfection de la voie carrossable et des trottoirs après l'achèvement de travaux d'infrastructure conséquents dans les sous-sol => dépassement des budgets et retards ;
-   * son esquisse n'a fait l'objet que de deux présentations auprès de certains copropriétaires en dehors d'assemblées générales (15.12.2012 avenue de Versailles et novembre 2013 dans la Salle des Casiers) => aucun vote sur l'esquisse en question en AG ;
-   * l'AG extraordinaire du 20.11.2014 a décidé de résilier le contrat de l'architecte Fontenelle et de l'ingénieur en stabilité *JZH Partners*.
+   * son esquisse reportait le moment d'une réfection de la voie carrossable et des trottoirs après l'achèvement de travaux d'infrastructure conséquents dans les sous-sols ;
+   * ses hypothèses de travail ont certes fait l'objet de présentations auprès de certains copropriétaires en dehors des assemblées générales (le 15.12.2012 avenue de Versailles et en novembre 2013 dans la Salle des Casiers), mais ...
+   * aucune esquisse n'a été soumise aux copropriétaires => aucune discussion, aucun vote, aucun amendement sollicité auprès des copropriétaires en AG ;
+   * l'[AG extraordinaire du 20.11.2014](http://brab80.webs.com/PV_AG_extra_20141120.pdf) a décidé de résilier le contrat de l'architecte Fontenelle et de l'ingénieur en stabilité *JZH Partners*.
 
- 
+* Suite à un avis du service des pompiers, le Syndic a décidé la fermeture permanente à partir du xx.07.2014 de l'accès à la voie carrossable. 
 
 
  (et non seulement au côté adjacent aux jardins), afin d'achever l'étanchéification des abords situés du côté de l'Avenue de la Brabançonne ;
