@@ -52,7 +52,23 @@ Faut-il (ou non) commander des travaux pour réparer le trottoir du côté adjac
 
 ---
 
-Il est rappelé l'extrait suivant du procès-verbal de l'AG du 27.03.2012
+Il est rappelé l'extrait suivant du procès-verbal de l'[AG du 27.03.2012](http://brab80.webs.com/PV_AG_2012.pdf)
+
+> "Dumoulin  effectue  trois  déclarations  unilatérales,  qu’il  demande  au  syndic  et  à  la  Secrétaire  de 
+l’Assemblée Générale d’acter au procès-verbal :"
+> 
+> 1.  Seuls  les  travaux  de  stabilité  de  l'immeuble,  dont  il  sera  démontré  en   Assemblée 
+l'impérieuse  nécessité,  seront  susceptibles  d'être  supportés  solidairement  par  les 
+propriétaires  d'appartements  et  de  garages,  car  ils  relèvent  de  l'article  39  alinéa  2  du 
+règlement de copropriété, déposé chez Me Morren le 27 juillet 1955. 
+> 2.  Les  autres  réparations  et  travaux  sont  "non  indispensables"  au  sens  du  règlement  du 
+règlement  de  copropriété,  déposé  chez Me Morren  le  27  juillet  1955,   et  relèvent  par 
+conséquent de  l'article 40 du dit  règlement de  copropriété  ;  l'Assemblée Générale devra 
+par  conséquent  recevoir  toutes  les  garanties  que  leur  exécution  éventuelle  ultérieure  ne 
+mettra en aucune manière en danger la stabilité de l'immeuble. 
+> 3.  Il est rappelé que « dans  le cas où un copropriétaire augmenterait  les charges communes 
+pour  son  profit  personnel,  il  devra  supporter  seul  cette  augmentation »  (art.  62  du  du 
+règlement de copropriété, déposé chez Me Morren le 27 juillet 1955)  "
 
 
    * majorité requise : comme il s'agit d'un mandat à confier au conseil de copropriété, **75%**
