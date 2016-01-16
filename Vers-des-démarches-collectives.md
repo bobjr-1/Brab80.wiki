@@ -50,6 +50,9 @@ Faut-il (ou non) commander des travaux pour réparer le trottoir du côté adjac
 
 * L'[AG du 24.03.2015](http://brab80.webs.com/AG2015/OdJ_AG_20150324.pdf) a refusé d'accorder de mandat au conseil de copropriété d'élaborer la suite du projet sur les bases de l'association "Fontenelle/JZH Partners".
 
+* Il est rappelé la proposition contenue dans le [courriel](https://github.com/bobjr-1/Brab80/wiki/Drinks-de-janvier-2016) qui vous a été envoyé le 11.01.2016 : 
+   * "x"
+
 ---
 
 Il est rappelé l'extrait suivant du procès-verbal de l'[AG du 27.03.2012](http://brab80.webs.com/PV_AG_2012.pdf)
