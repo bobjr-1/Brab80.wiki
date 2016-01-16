@@ -36,7 +36,9 @@ Faut-il (ou non) donner mandat au Syndic de transcrire le règlement de copropri
    * aucune esquisse n'a été soumise aux copropriétaires => aucune discussion, aucun vote, aucun amendement sollicité auprès des copropriétaires en AG ;
    * l'[AG extraordinaire du 20.11.2014](http://brab80.webs.com/PV_AG_extra_20141120.pdf) a décidé de résilier le contrat de l'architecte Fontenelle et de l'ingénieur en stabilité *JZH Partners*.
 
-* Suite à un avis du service des pompiers, le Syndic a décidé la fermeture permanente à partir du xx.07.2014 de l'accès à la voie carrossable. 
+* Faisant suite à un avis du service des pompiers de la Ville de Bruxelles, le Syndic a décidé la [fermeture permanente à partir du 21.07.2014](http://brab80.webs.com/Avis_Voie_Carrossable_201407716.pdf) de l'accès des véhicules à la voie carrossable. 
+
+* L'AG du xx.03.2015 a voté la motion suivante : "x"
 
 
  (et non seulement au côté adjacent aux jardins), afin d'achever l'étanchéification des abords situés du côté de l'Avenue de la Brabançonne ;
