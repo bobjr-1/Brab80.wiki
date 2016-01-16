@@ -9,7 +9,7 @@ Pour les sujets suivants, numérotés **[1.](https://github.com/bobjr-1/Brab80-F
 
 ## [1.](https://github.com/bobjr-1/Brab80-Flash-Notes/wiki/1)
 
-Faut-il ou non accorder décharge au syndic précédent ?
+Faut-il (ou non) accorder décharge au syndic précédent ?
 
 ---
 
