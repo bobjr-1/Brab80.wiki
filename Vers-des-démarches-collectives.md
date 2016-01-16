@@ -44,7 +44,7 @@ NB : un mandat du conseil de copropriété ne peut durer qu'un an, il ne doit pa
 
 * Ensuite, en début d'année, le "*GAQ*", comité des riverains du nord-est de Bruxelles (= quartier européen + quartier des parcs), a fait mention d'une initiative déjà en cours du côté du "parc anonyme" (= ainsi que l'appellent les riverains de ce parc situé derrière le bâtiment "Charlemagne" et en face de l'une des entrées de la station de métro "Maelbeek"), baptisé "parc de la Vallée du Maelbeek"
    * un lancement de projet de compost collectif, par exemple sur le modèle de celui du parc de la Vallée du Maelbeek (voir page 2/3 du mail du GAQ du 08.01.2016) ;un lancement de projet de compost collectif, par exemple sur le modèle de celui du parc de la Vallée du Maelbeek (voir page 2/3 du mail du GAQ du 08.01.2016) ;
-   * voir l'une des pièces jointes annexées au courriel qui vous a été envoyé le 11.01.2016.
+   * voir l'une des pièces jointes annexées au [courriel](https://github.com/bobjr-1/Brab80/wiki/Drinks-de-janvier-2016) qui vous a été envoyé le 11.01.2016.
 
 * Une telle idée peut être lancée sous le point "Suggestions (sans vote) de la part des copropriétaires"
    * En cas d'intérêt, nos *drinks* organisés tout au long de l'année 2017 pourront "charpenter" davantage, notamment en ce qui concerne l'endroit (= qui ne doit gêner personne !), les modalités d'entretien, l'ouverture (ou non) aux habitants des rues de l'Abdication, Luther, etc.
