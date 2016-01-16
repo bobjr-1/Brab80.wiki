@@ -24,8 +24,11 @@
    * **(a) entre l'ACP**, représentée d'avril 2011 à février 2012 par le conseil de copropriété, présidé par M. Chr. Feijt ayant reçu mandat (mais n'ayant plus sollicité de mandat à la majorité des 3/4 depuis l'AG du 27.03.2012) de publier un appel d'offres au "*Bulletin des Adjudications*" ;
    * entre l'ACP, représentée exclusivement par le syndic, à la condition que celui-ci obtienne des autorisations d'effectuer les différentes étapes de travaux de l'AG (ce qui ne fut pas le cas, ni pour l'attribution du marché, ni pour l'exécution de forages), et
    * **(b) le copropriétaire principal**.
-* L'avis de l'avocat de la copropriété est dépourvu d'ambiguïté
-
+* L'avis de l'avocat de la copropriété est dépourvu d'ambiguïté : certes, l'ACP a une personnalité juridique, mais ...
+   * l'ACP n'a **pas** été créée pour satisfaire spécifiquement des besoins d’intérêt général ayant un caractère autre qu’industriel ou commercial ; l'ACP n'a pas pour objet de servir un quelconque intérêt général ;
+   * le copropriétaire majoritaire est lié par l’acte de base et le règlement de copropriété au même titre que les autres propriétaires (article 577-4 du Code civil) ; de ce fait, il se trouve dans une position de simple propriétaire n’ayant aucune volonté de servir un intérêt général ;
+   * la gestion de l’ACP n'est **pas** soumise à un contrôle de l'&Eacute;tat, de collectivités territoriales ou d'un organisme de droit public ; seuls les copropriétaires décident au sein de l'ACP, sans **aucune intervention (= tutelle) extérieure admissible**.
+* Enfin, et surtout, l'avocat a écrit ce qui suit :
 
 
 
