@@ -42,7 +42,7 @@ Faut-il (ou non) commander des travaux pour réparer le trottoir du côté adjac
 * L'assemblée générale n'a jamais été amenée à se prononcer sur les résultats de l'étude "*Fontenelle/JZH Partners*"
    * il n'a pas été demandé à l'AG si elle acceptait le diagnostic des pathologies dont souffrent les sous-sols ;
    * aucune esquisse ni plans (avant/après) n'ont été soumis ;
-   * aucune évaluation des travaux nécessaires n'a été soumise ;
+   * aucune estimation précise (année par année) des budgets travaux à prévoir n'a été soumise ;
    * aucun permis d'environnement, recherche d'amiante, etc. n'ont été recherchés ; seules exceptions, une étude de la pollution des sous-sols a été entreprise par le copropriétaire principal en 2015 et le remplacement des canalisations de gaz appartenant au copropriétaire principal a été effectué à ses frais ;
    * aucune augmentation des charges (ponctuelles ou par constitution d'un fonds de réserve spécifique) n'a été sollicitée.
 
