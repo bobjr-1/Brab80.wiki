@@ -42,5 +42,5 @@ Faut-il (ou non) donner mandat au Syndic de transcrire le règlement de copropri
    * Comme indiqué dans le texte de la motion, la réfection s'est effectuée "devant la Résidence sur le privé", c'est-à-dire uniquement du côté adjacent aux jardins).
 
 * La question est de savoir si la réparation de l'autre trottoir, celui qui est situé le long des trois entrées de l'immeuble est également souhaitée.
-   * budget estimé : 2.600 &euro; / 2.700 &euro; (soit 15 à 16 &euro; pour 600 quotités)
+   * budget estimé : 2.600 &euro; / 2.700 &euro; (soit une charge unique de 15 à 16 &euro; pour 600/100.000èmes)
 
