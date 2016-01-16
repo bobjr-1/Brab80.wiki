@@ -36,3 +36,7 @@
 
 * Dans son avis, l'avocat ajoute que **les règles de vote en AG pour des décisions de travaux sont incompatibles** avec les procédures exigées par la loi du 15.06.2006 relative aux marchés publics  : "*La combinaison de l’article 577-7, §1, 1°, d) :* "[L’Assemblée générale décide, à la majorité des trois quarts des voix] du montant des marchés et des contrats à partir duquel une mise en concurrence est obligatoire, sauf les actes visés à l'article 577-8, § 4, 4°." *et de l’article 577-8, §4,  13° du Code civil :* "[Le syndic se  doit] de présenter, pour la mise en concurrence visée à l'article 577-7, § 1er, 1°, d) une pluralité de devis établis sur la base d'un cahier des charges préalablement élaboré" *est incompatible avec la procédure exigée par la loi du 15 juin 2005 relative aux les marchés publics. Rappelons que l’article 577-14 du Code civil énonce que toutes les dispositions susmentionnées sont impératives.*"
 
+## [3.](https://github.com/bobjr-1/Brab80-Flash-Notes/wiki/3) Entérinement du règlement de copropriété conforme à la loi du 2 juin 2010
+
+* sur le [Blog de la Brabançonne](http://brab80.webs.com/index.htm#20140210)
+
