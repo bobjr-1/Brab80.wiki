@@ -40,10 +40,11 @@
 
 * La loi du 2 juin 2010 a modifié le Code Civil à propos des statuts des copropriétés de la manière suivante
 "*L'acte de base et le règlement de copropriété, qui constituent les statuts de l'immeuble ou du groupe d'immeubles bâtis, ainsi que toute modification apportée à ceux-ci, doivent faire l'objet d'un acte authentique*" (art. 577-4 §1er CC) et "*Les dispositions de la présente section sont impératives. Les dispositions statutaires non conformes à la législation en vigueur sont de plein droit remplacées par les dispositions légales correspondantes à compter de leur entrée en vigueur*" (art. 577-14 CC)
-   * les statuts ont fait l'objet d'un acte authentique lors de leur dépôt, le xx.xx.195x ;
+   * les statuts ont fait l'objet d'un acte authentique lors de leur transcription en 1955 et 1956 ;
+   * l'[Acte de base](http://brab80.webs.com/Acte_de_Base.pdf) n'a jamais plus été modifié depuis 1956 ;
    * les règles de fonctionnement de l'assemblée générale, le contrat de syndic, la décision de ne pas créer d'associations partielles prise par l'AG du 30.04.2013 et les règles de fonctionnement du conseil de copropriété ont été autant de mises en conformité progressive par rapport à la loi du 02.06.2010, ce qui a confirmé que certaines dispositions du règlement de copropriété ont été réputées caduques, de par l'usage. 
 
-* L'Assemblée générale du 28.04.2011 a décidé de confier un budget de 1.000 &euro; HTVA au syndic pour obtenir d'un cabinet d'avocats le toilettage du règlement de copropriété ; l'AG du 27.03.2012 a doublé ce budget (=> 2.420 &euro; TTC)
+* L'[AG du 28.04.2011 (point 10 - p8/14)](http://brab80.webs.com/PV_AG_20110428.pdf) a décidé de confier un budget de 1.000 &euro; HTVA au syndic pour obtenir d'un cabinet d'avocats le toilettage du règlement de copropriété ; l'AG du 27.03.2012 a doublé ce budget (=> 2.420 &euro; TTC)
 
 * sur le [Blog de la Brabançonne](http://brab80.webs.com/index.htm#20140210)
 
