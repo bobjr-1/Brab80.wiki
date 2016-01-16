@@ -25,5 +25,17 @@ Faut-il (ou non) donner mandat au Syndic de transcrire le règlement de copropri
 
 ----
 
-## [4.](https://github.com/bobjr-1/Brab80-Flash-Notes/wiki/4)
+## [4.](https://github.com/bobjr-1/Brab80-Flash-Notes/wiki/4) Travaux. Réfection des trottoirs du côté adjacent à l’immeuble
+
+* Le procès-verbal de l'AG du xx.XX.2010 indiquait que "x"
+
+* L'architecte Fontenelle avait interprété le marché de service (phase d'étude consistant en la production d'une esquisse en 90 jours calendrier et avec une réduction d'honoraires de 40% sur le cahier de charges "honoraires architecture" spécifique mis à disposition par la SLRB) comme incluant la transformation de la voie carrossable et de ses deux trottoirs en un espace herboré. Toutefois,
+   * son esquisse reportait la réfection de la voie carrossable et des trottoirs après l'achèvement de travaux d'infrastructure conséquents dans les sous-sol => dépassement des budgets et retards ;
+   * son esquisse n'a fait l'objet que de deux présentations auprès de certains copropriétaires en dehors d'assemblées générales (15.12.2012 avenue de Versailles et novembre 2013 dans la Salle des Casiers) => aucun vote sur l'esquisse en question en AG ;
+   * l'AG extraordinaire du 20.11.2014 a décidé de résilier le contrat de l'architecte Fontenelle et de l'ingénieur en stabilité *JZH Partners*.
+
+ 
+
+
+ (et non seulement au côté adjacent aux jardins), afin d'achever l'étanchéification des abords situés du côté de l'Avenue de la Brabançonne ;
 
