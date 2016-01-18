@@ -10,6 +10,8 @@ sprl "Managimme" bvba
 
 ##Paragraphes introductifs
 
+#### Si le point est destiné à être soumis à un vote
+
 En vue de la prochaine réunion de l'assemblée générale des copropriétaires de l'ACP "Résidence Complexe Brabançonne" (numéro d'entreprise 0850.083.452), j'ai l'honneur de vous faire connaître au moyen du présent courrier recommandé adressé sous couvert de l'ACP, située aux 80, 80A et 80B de l'avenue de la Brabançonne à 1000 Bruxelles, en votre siège de syndic désigné par l'ACP qu'à la suite de plusieurs rencontres entre copropriétaires, un consensus s'est fait jour pour que je propose à l'assemblée générale de délibérer, puis d'adopter ce qui suit, pour autant qu'il en plaise **à la majorité prévue par l'article 577-x du Code Civil.**
 
 ####Aide-mémoire des bases juridiques (majorités requises)
@@ -18,6 +20,10 @@ En vue de la prochaine réunion de l'assemblée générale des copropriétaires 
 * majorité des 3/4 = art 577-7 §1er 1°
 * majorité des 4/5 = art 577-7 §1er 2°
 * unanimité = art 577-7 §3
+
+#### S'il s'agit d'un point pour information (PAS de VOTE)
+
+En vue de la prochaine réunion de l'assemblée générale des copropriétaires de l'ACP "Résidence Complexe Brabançonne" (numéro d'entreprise 0850.083.452), j'ai l'honneur de vous faire connaître au moyen du présent courrier recommandé adressé sous couvert de l'ACP, située aux 80, 80A et 80B de l'avenue de la Brabançonne à 1000 Bruxelles, en votre siège de syndic désigné par l'ACP qu'à la suite de plusieurs rencontres entre copropriétaires, un consensus s'est fait jour pour que j'informe formellement l'assemblée générale de ce qui suit.
 
 ##Paragraphes de conclusion
 
