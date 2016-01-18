@@ -10,7 +10,7 @@
 ## Démarches collectives
 
 * du 13.01.2016 au 18.01.2016 - &Eacute;tat des projets soumis à la réflexion collective
-* 22.01.2016 - Fin de la mise au point de [lettres collectives](https://github.com/bobjr-1/Brab80/wiki/Vers-des-demarches-collectives) à notifier au Syndic
+* **29.01.2016** - "*date-objectif*" pour la fin de la mise au point de [lettres collectives](https://github.com/bobjr-1/Brab80/wiki/Vers-des-demarches-collectives) à notifier au Syndic
 
 ## Rapport annuel 2016
 
