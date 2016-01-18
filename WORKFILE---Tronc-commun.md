@@ -17,8 +17,8 @@ En vue de la prochaine réunion de l'assemblée générale des copropriétaires 
 ####Aide-mémoire des bases juridiques (majorités requises)
 
 * majorité simple = art 577-6 §8
-* majorité des 3/4 = art 577-7 §1er 1°
-* majorité des 4/5 = art 577-7 §1er 2°
+* majorité des 3/4 = art 577-7 §1 1° b) [travaux] ou art 577-7 §1 1° c) [mandat au conseil de copropriété]
+* majorité des 4/5 = art 577-7 §1 2°
 * unanimité = art 577-7 §3
 
 #### S'il s'agit d'un point pour information (PAS de VOTE)
