@@ -6,6 +6,9 @@
 * 11.01.2016 - Invitation aux [drinks de janvier](https://github.com/bobjr-1/Brab80/wiki/Drinks-de-janvier-2016)
 * **13.01.2016** - Création du wiki
 * 14.01.2016 - Début de la préparation des démarches collectives
+* 21.01.2016 - Création de *Padlets* : 
+   * statuts
+   * lettres collectives
 
 ## Démarches collectives
 
