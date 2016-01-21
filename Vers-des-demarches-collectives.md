@@ -10,7 +10,8 @@ Ce courrier recommandé intégrera :
 
 ## [1.](https://github.com/bobjr-1/Brab80-Flash-Notes/wiki/1)
 
-Faut-il (ou non) accorder décharge au syndic précédent ?
+Faut-il (ou non) accorder décharge au syndic précédent ?  
+**NB:** Au terme du drink du 18.01.2016, cette démarche n'a pas été retenue ; elle a été remplacée par l'adjonction de trois propositions d'amendements au [**contrat de syndic**](https://github.com/bobjr-1/Brab80-Flash-Notes/wiki/1a).
 
 ---
 
