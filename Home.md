@@ -7,8 +7,8 @@
 * **13.01.2016** - Création du wiki
 * 14.01.2016 - Début de la préparation des démarches collectives
 * 21.01.2016 - Création de *Padlets* : 
-   * statuts
-   * lettres collectives
+   * [statuts](http://padlet.com/brab80webscom/Statuts_ACP_Brabanconne)
+   * [lettres collectives](http://padlet.com/brab80webscom/points_AG_2016)
 
 ## Démarches collectives
 
