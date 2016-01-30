@@ -4,7 +4,7 @@ Logement Bruxellois
 Avenue Cardinal Mercier, 37  
 1000 - Bruxelles
 
-##&lt;BODY&gt;
+##Rappel des obligations
 
 En date du xx mars 2015, la Ministre Fremault a annoncé
 
@@ -20,7 +20,7 @@ je me dois de vous rappeler que le Code Civil (art. 577) relatif à la copropri�
 * Art. 577-10 §4 dernière phrase : "Tout membre de l'assemblée générale des copropriétaires est tenu d'**informer sans délai le syndic** des droits personnels qu'il aurait concédés à des tiers sur son lot privatif."
 * Art. 577-11 §3 : "En cas de cession ou de démembrement du droit de propriété sur un lot privatif, le notaire instrumentant informe le syndic de la date de la passation de l'acte, de l'identification du lot privatif concerné, de l'identité et de l'**adresse actuelle et, le cas échéant, future des personnes** concernées."
 
-Un commentaire développant ces obligations figure dans l'article de Philippe Van de Wiele et Serge Winnykamien *in* "*Copropriété et syndic d'immeubles*", De Boeck & Larcier, 1997 :
+Un commentaire développant le détail pratique de ces obligations figure dans l'article de Philippe Van de Wiele et Serge Winnykamien *in* "*Copropriété et syndic d'immeubles*", De Boeck & Larcier, 1997 ; je vous le livre.
   
 "*Si cet article 577-10 §4, 1° et 2° règle l'information des tiers en l'absence de transcription, il pose par ailleurs une série de problèmes pratiques :*   
 
@@ -28,3 +28,9 @@ Un commentaire développant ces obligations figure dans l'article de Philippe Va
 * *[p]our plus de sécurité, ces problèmes devront être abordés et solutionnés dans le règlement de copropriété* (...) ;  
 * *[e]nfin, signalons que tout occupant ne disposant pas d'un droit de vote peut se pourvoir devant le Juge de Paix dans les trois mois de la décision de l'assemblée générale qui viendrait à lui causer préjudice (art. 577-10 §4 in fine)*"
 
+#####Je vous prie par conséquent de me faire connaître, pour chaque lot susmentionné l'identité des personnes à qui la société "Logement bruxellois" concède des droits personnels sur ce dit lot privatif.  
+
+le nom 
+##Demandes en vue de l'AG 2016
+
+Par ailleurs, le Code Civil
