@@ -52,6 +52,5 @@ Par ailleurs, le Code Civil prévoit ce qui suit :
 
 ---
 
-Je vous prie de me confirmer votre adresse, ainsi que le nom de la personne que votre société désignera comme mandataire dans les conditions fixées à l'article 577-6 §7 du Code Civil pour exercer les droits en assemblée générale du copropriétaire détenteur des lots `µ`
-
+Je vous prie de me confirmer l'adresse à laquelle vous adresser désormais les convocations d'assemblées générales, ainsi que **le nom de la personne que votre société désignera comme mandataire** dans les conditions fixées à l'article 577-6 §7 du Code Civil pour exercer les droits en assemblée générale du copropriétaire détenteur des lots `P003 P004 P005 P006 P008 P009 P010 P011 P012 P014 P015 P016 P017 P018 P022 P025 P027 P028 P029 P030 P033 P034 P037 P038 P040 P041 P042 P045 P046 P049 P050 P051 P052 P053 P054 P057 P058 P060 P061 P064 P065 P066 P069 P070 P073 P074 P075 P076 P077 P078 P080 P081 P082 P086 P088 P089 P090 P093 P094 P097 P098 P100 P101 P102 P106 P113 P114 P118 P122 P124 P125 P126 P129 P130 P134 P136 P137 P138 P139 P140 P141 P142 P145 P146 P148 P149 P150 P151 P152 P153 P154 P155 P156` et d'un certain nombre de garages (sous réserve, en ce qui concerne les garages, d'en avoir fourni aux autres copropriétaires les références des lots, la localisation sur plans des lots et les noms et adresses des locataires).
 
