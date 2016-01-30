@@ -8,7 +8,7 @@ Avenue Cardinal Mercier, 37
 
 Le site de la SLRB ( page [http://www.bghm.irisnet.be/publications/actualites/agrement-et-regroupement-des-sisp-9](http://www.bghm.irisnet.be/publications/actualites/agrement-et-regroupement-des-sisp-9) ) fait état de ce qui suit : "*les opérations de scission des SISP : Le Foyer Bruxellois, Lorébru et Sorelo ont été réalisées et prennent effet au 1er janvier 2016.*"
 
-Après consultation de votre site dans le courant du mois de janvier 2016, il est apparu que xxx
+Après consultation du site [http://www.lorebru.be/fr/](http://www.lorebru.be/fr/) dans le courant du mois de janvier 2016, il est apparu que "*Suite à la fusion avec le Foyer Bruxellois, LOREBRU change de nom et déménage… Le nouveau nom de la société est LE LOGEMENT BRUXELLOIS.*"
 
 En tant que syndic de l'ACP "Brabançonne", à laquelle la société LOREBRU prenait part en tant que propriétaire des lots suivants : 
 
