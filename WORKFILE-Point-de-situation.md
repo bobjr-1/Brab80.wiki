@@ -12,7 +12,16 @@ Après consultation de votre site dans le courant du mois de janvier 2016, il es
 
 En tant que syndic de l'ACP "Brabançonne", à laquelle la société LOREBRU prenait part en tant que propriétaire des lots suivants : 
 
-`µ`
+`P003 P004 P005 P006 P008 P009 P010 P011 P012 P014`  
+`P015 P016 P017 P018 P022 P025 P027 P028 P029 P030` 
+`P033 P034 P037 P038 P040 P041 P042 P045 P046 P049`  
+`P050 P051 P052 P053 P054 P057 P058 P060 P061 P064`  
+`P065 P066 P069 P070 P073 P074 P075 P076 P077 P078`  
+`P080 P081 P082 P086 P088 P089 P090 P093 P094 P097`
+`P098 P100 P101 P102 P106 P113 P114 P118 P122 P124`  
+`P125 P126 P129 P130 P134 P136 P137 P138 P139 P140`  
+`P141 P142 P145 P146 P148 P149 P150 P151 P152 P153`  
+`P154 P155 P156` + `PG320 (détail des locataires, garage par garage, à fournir)`
 
 je me dois de vous rappeler que le Code Civil (art. 577) relatif à la copropriété prévoit ce qui suit :
 
@@ -39,9 +48,10 @@ Je vous prie par conséquent de me faire connaître, pour chaque lot susmentionn
 Par ailleurs, le Code Civil prévoit ce qui suit : 
 
 * **Art 577-10 §1er/1** : "Chaque membre de l'assemblée générale des copropriétaires informe sans délai le syndic de ses changements d'adresse ou des changements intervenus dans le statut de droit réel de la partie privative. Les convocations envoyées à la dernière adresse connue du syndic à la date de l'envoi sont réputées régulières."
+* **Art. 577-6 §7** : "Tout copropriétaire peut se faire représenter par un mandataire, membre de l'assemblée générale ou non. La procuration désigne nommément le mandataire. La procuration peut être générale ou spéciale et ne peut concerner qu'une assemblée générale, hormis le cas d'une procuration notariée générale ou spéciale."
 
 ---
 
-Je vous prie de me confirmer votre adresse, ainsi que le nom de la personne qui exercera les droits en assemblée générale du copropriétaire détenteur des lots `µ`
+Je vous prie de me confirmer votre adresse, ainsi que le nom de la personne que votre société désignera comme mandataire dans les conditions fixées à l'article 577-6 §7 du Code Civil pour exercer les droits en assemblée générale du copropriétaire détenteur des lots `µ`
 
 
