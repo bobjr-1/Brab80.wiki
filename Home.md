@@ -9,7 +9,7 @@
 * 21.01.2016 - Création de *Padlets* : 
    * [statuts](http://padlet.com/brab80webscom/Statuts_ACP_Brabanconne)
    * [lettres collectives](http://padlet.com/brab80webscom/points_AG_2016)
-* 30.01.2016 - Point de situation auprès du copropriétaire principal
+* 30.01.2016 - [Point de situation](https://github.com/bobjr-1/Brab80/wiki/WORKFILE-Point-de-situation) éventuel du Syndic auprès du copropriétaire principal
 
 ## Démarches collectives
 
