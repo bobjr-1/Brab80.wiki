@@ -6,7 +6,7 @@ Avenue Cardinal Mercier, 37
 
 ##Rappel des obligations
 
-Le site de la SLRB ( page [http://www.bghm.irisnet.be/publications/actualites/agrement-et-regroupement-des-sisp-9](http://www.bghm.irisnet.be/publications/actualites/agrement-et-regroupement-des-sisp-) ) fait état de ce qui suit : "*les opérations de scission des SISP : Le Foyer Bruxellois, Lorébru et Sorelo ont été réalisées et prennent effet au 1er janvier 2016.*"
+Le site de la SLRB ( page [http://www.bghm.irisnet.be/publications/actualites/agrement-et-regroupement-des-sisp-9](http://www.bghm.irisnet.be/publications/actualites/agrement-et-regroupement-des-sisp-9) ) fait état de ce qui suit : "*les opérations de scission des SISP : Le Foyer Bruxellois, Lorébru et Sorelo ont été réalisées et prennent effet au 1er janvier 2016.*"
 
 Après consultation de votre site dans le courant du mois de janvier 2016, il est apparu que xxx
 
