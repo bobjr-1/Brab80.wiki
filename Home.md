@@ -10,12 +10,14 @@
    * [statuts](http://padlet.com/brab80webscom/Statuts_ACP_Brabanconne)
    * [lettres collectives](http://padlet.com/brab80webscom/points_AG_2016)
 * 30.01.2016 - [Point de situation](https://github.com/bobjr-1/Brab80/wiki/WORKFILE-Point-de-situation) éventuel du Syndic auprès du copropriétaire principal
+* 01.02.2016 - envoi de la lettre de candidature (Commissaire aux comptes)
 
 ## Démarches collectives
 
 * du 13.01.2016 au 18.01.2016 - &Eacute;tat des projets soumis à la réflexion collective
 * **29.01.2016** - "*date-objectif*" pour la finalisation de la rédaction des [lettres collectives](https://github.com/bobjr-1/Brab80/wiki/Vers-des-demarches-collectives)
 * 31.01.2016 - envoi des lettres **5** , **3** et **2** au Syndic
+* 02.02.2016 - envoi de la lettre **6** au Syndic
 
 ## Rapport annuel 2016
 
