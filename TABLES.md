@@ -6,7 +6,7 @@ Toutefois, l'impact de cette augmentation a été contrebalancée par de moins f
 
 Par ailleurs, la consommation de mazout de chauffage a été en hausse (de 16.183 l). Toutefois, la copropriété a payé 28.431,85 € de moins en 2015 par rapport à 2014. Le diagramme montre que c'est surtout au 4ème trimestre que le prix à la pompe s'est effondré.
 
-Le syndic continue le processus de récupération des arriérés de charges. Plusieurs dossiers de récupération par voie judiciaire ont abouti avec succès pour l'ACP en 2015, dont en particulier le garage détenu par la société américaine *Lifelong Asset LLC*.
+Le syndic continue le processus de récupération des arriérés de charges. Plusieurs dossiers de récupération par voie judiciaire ont abouti avec succès pour l'ACP en 2015, dont en particulier celle du garage détenu par la société américaine *Lifelong Asset LLC*.
 
 ## Aperçu des comptes en 2015
 
