@@ -1,6 +1,6 @@
 ## Aperçu des comptes en 2015
 
-####&Eacute;volution des dépenses
+####&Eacute;volution générale des dépenses
 
 x
 
@@ -8,14 +8,14 @@ x
 
 x
 
-####&Eacute;volution des dépenses non prévisibles (travaux, dépannages, frais privatifs)
+####&Eacute;volution des dépenses non prévisibles
 
 x
 
-####Mazout de chauffage : consommation et prix
+####Achats de combustibles
 
 x
 
-####Assurance incendie de l'immeuble
+####Assurance de l'immeuble
 
 x
