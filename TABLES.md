@@ -2,11 +2,11 @@
 
 ####&Eacute;volution générale des dépenses
 
-x
+![](https://sites.google.com/site/brab80refs/home/2-suivi/les-comptes-en-2015/Compa_2014-2015_Overall.png?attredirects=0)
 
 ####&Eacute;volution des dépenses fixes et récurrentes
 
-x
+![](https://sites.google.com/site/brab80refs/home/2-suivi/les-comptes-en-2015/Compa_2014-2015_Previsible.png?attredirects=0)
 
 ####&Eacute;volution des dépenses non prévisibles
 
@@ -14,7 +14,7 @@ x
 
 ####Achats de combustibles
 
-x
+![](https://sites.google.com/site/brab80refs/home/2-suivi/les-comptes-en-2015/Mazout.png?attredirects=0)
 
 ####Assurance de l'immeuble
 
