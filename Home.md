@@ -19,16 +19,3 @@
 * 31.01.2016 - envoi des lettres **5** , **3** et **2** au Syndic
 * 02.02.2016 - envoi de la lettre **6** au Syndic
 
-## Rapport annuel 2016
-
-* Bilans
-  * au **31.12.2014**
-  * au 31.03.2015 - au 30.06.2015 - au 30.09.2015
-  * au **31.12.2015**
-  * mouvements remarquables
-* Arriérés
-  * situation au [11.02.2015](https://sites.google.com/site/brab80refs/home/5-arrieres)
-  * évolution en 2015
-
-
-
