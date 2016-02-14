@@ -19,3 +19,11 @@
 * 31.01.2016 - envoi des lettres **5** , **3** et **2** au Syndic
 * 02.02.2016 - envoi de la lettre **6** au Syndic
 
+## Aperçu des comptes en 2015
+
+* évolution des dépenses
+   * 14.02.2016 - dépenses fixes et récurrentes
+   * 14.02.2016 - dépenses non prévisibles (travaux, dépannages, frais privatifs)
+* 13.02.2016 - mazout de chauffage : consommation et prix
+* 13.02.2016 - assurance incendie de l'immeuble
+
