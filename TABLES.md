@@ -1,4 +1,4 @@
-En 2015, les dépenses ont augmenté d' 1,5% par rappport à l'exercice précédent.  
+En 2015, les dépenses ont augmenté d' 1,5% par rapport à l'exercice précédent.  
 Les dépenses fixes et récurrentes sont par contre en baisse de 1,1%.
 
 Des travaux avaient été décidés par l'assemblée dans les différentes parties de l'immeuble (réfection des cabines d'ascenseurs, rafraîchissement des halls d'entrées) qui ont produit une forte augmentation du volume des dépenses imprévisibles dans les deux derniers trimestres de 2015.  
