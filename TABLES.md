@@ -4,7 +4,7 @@ Les dépenses fixes et récurrentes sont par contre en baisse de 1,1%.
 Des travaux avaient été décidés par l'assemblée dans les différentes parties de l'immeuble (réfection des cabines d'ascenseurs, rafraîchissement des halls d'entrées) qui ont produit une forte augmentation du volume des dépenses imprévisibles dans les deux derniers trimestres de 2015.  
 Toutefois, l'impact de cette augmentation a été contrebalancée par de moins fréquentes interventions en dépannages, signe de meilleure tenue quotidienne de l'immeuble.
 
-Par ailleurs, la consommation de mazout de chauffage a été en hausse (de 16.183 l). Toutefois, la copropriété a payé 28.431,85 € de moins en 2015 par rapport à 2014. Le diagramme montre que c'est surtout au 4ème trimestre que le prix à la pompe s'est effondré.
+Par ailleurs, la consommation de mazout de chauffage a été en hausse de 16.183 litres. Toutefois, la copropriété a payé 28.431,85 € de moins en 2015 par rapport à 2014. Le diagramme montre que c'est surtout au 4ème trimestre que le prix à la pompe s'est effondré.
 
 Le syndic continue le processus de récupération des arriérés de charges. Plusieurs dossiers de récupération par voie judiciaire ont abouti avec succès pour l'ACP en 2015, dont en particulier celle du garage détenu par la société américaine *Lifelong Asset LLC*.
 
