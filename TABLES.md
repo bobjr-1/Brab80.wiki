@@ -1,7 +1,7 @@
 En 2015, les dépenses ont augmenté d' 1,5% par rapport à l'exercice précédent.  
 Les dépenses fixes et récurrentes sont par contre en baisse de 1,1%.
 
-> Il est toutefois **remarquable** de noter que **les charges de 2015 sont moins élevées d'un demi pour cent par rapport à celles de 2010**, dernière année pour laquelle les comptes du syndic précédent avaient été approuvés par l'Assemblée générale.
+> Il est toutefois **remarquable** de noter que **les charges de 2015 restent de 0,5% moins élevées que celles de 2010**, dernière année pour laquelle les comptes du syndic précédent avaient été approuvés par l'Assemblée générale.
 
 Des travaux avaient été décidés par l'assemblée dans les différentes parties de l'immeuble (réfection des cabines d'ascenseurs, rafraîchissement des halls d'entrées) qui ont produit une forte augmentation du volume des dépenses imprévisibles dans les deux derniers trimestres de 2015.  
 Toutefois, l'impact de cette augmentation a été contrebalancée par de moins fréquentes interventions en dépannages, signe de meilleure tenue quotidienne de l'immeuble.
