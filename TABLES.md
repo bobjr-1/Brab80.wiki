@@ -19,3 +19,7 @@ x
 ####Assurance de l'immeuble
 
 x
+
+####Arriérés
+
+![](https://sites.google.com/site/brab80refs/home/2-suivi/les-comptes-en-2015/Arrieres.png?attredirects=0)
